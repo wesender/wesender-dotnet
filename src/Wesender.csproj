@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>Wesender</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>WeSender</Authors>
+    <Company>WeSender B.V.</Company>
+    <Description>Officiële .NET SDK voor de WeSender e-mail API</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://wesender.nl</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/nljerry/wesender-dotnet</RepositoryUrl>
+    <PackageTags>email;api;wesender;transactional</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
