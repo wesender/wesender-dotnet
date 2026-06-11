@@ -11,7 +11,7 @@
     <Description>Officiële .NET SDK voor de WeSender e-mail API</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://wesender.nl</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/nljerry/wesender-dotnet</RepositoryUrl>
+    <RepositoryUrl>https://github.com/wesender/wesender-dotnet</RepositoryUrl>
     <PackageTags>email;api;wesender;transactional</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>

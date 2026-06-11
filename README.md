@@ -77,4 +77,4 @@ catch (WesenderException ex)
 ## Links
 
 - [Documentatie](https://wesender.nl/docs/sdks/csharp)
-- [Issues](https://github.com/nljerry/wesender-dotnet/issues)
+- [Issues](https://github.com/wesender/wesender-dotnet/issues)
